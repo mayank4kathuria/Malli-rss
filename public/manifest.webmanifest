@@ -1,0 +1,12 @@
+{
+  "name": "Malli RSS",
+  "short_name": "Malli",
+  "description": "Your feeds, as channels. A local-first RSS reader.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0f14",
+  "theme_color": "#17181c",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
